@@ -1,0 +1,28 @@
+# Vector index — SKELETONS derived 1:1 from README historical anchors. Zero asserted
+# content: every vector is PENDING_PRIMARY_SOURCE with null source hash. Upgrade only
+# via Phase F capture + Phase G citation population under
+# NO_VERIFIED_WITHOUT_LOCAL_HASHED_ARTIFACT.
+campaign: turtle-island-us-ny-haudenosaunee-akwesasne-master-litigation
+generated_at: 2026-12-28T21:22:56Z
+vectors:
+  - vector_id: AKW-VEC-0001
+    title: "1794 Jay Treaty and cross-border mobility rights (verify)"
+    era: PENDING
+    status: PENDING_PRIMARY_SOURCE
+    source_artifact_hash: null
+    linked_vectors: []
+    notes: "skeleton from README anchor; populate via Phase F/G"
+  - vector_id: AKW-VEC-0002
+    title: "US-side jurisdiction, taxation and border-enforcement disputes (verify)"
+    era: PENDING
+    status: PENDING_PRIMARY_SOURCE
+    source_artifact_hash: null
+    linked_vectors: []
+    notes: "skeleton from README anchor; populate via Phase F/G"
+  - vector_id: AKW-VEC-0003
+    title: "Mohawk Akwesasne environmental-contamination documentation (verify relation to Love Canal lineage)"
+    era: PENDING
+    status: PENDING_PRIMARY_SOURCE
+    source_artifact_hash: null
+    linked_vectors: []
+    notes: "skeleton from README anchor; populate via Phase F/G"

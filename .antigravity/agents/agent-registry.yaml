@@ -1,0 +1,13 @@
+# Agent registry — ACTIVE_SCAFFOLD entries only. Nothing is 'deployed'; each lane
+# awaits Phase F/G source work and Phase H counsel gating.
+campaign: turtle-island-us-ny-haudenosaunee-akwesasne-master-litigation
+generated_at: 2026-12-28T21:22:56Z
+agents:
+  - id: "agent-forum-and-compliance-tracker"
+    scope: "Track legal-forum pathways, compliance dynamics, and documentation outputs relevant to the Kanien'kehá:ka (Mohawk) of Akwesasne claim against United States of America; instrument focus: UNDRIP (2007); ICCPR; ICESCR. Movements in scope: Akwesasne Mohawk Nation; Haudenosaunee Confederacy Lords of the Eastern Door. Maintain PENDING_PRIMARY_SOURCE discipline; no legal conclusions without Phase H counsel gating."
+    source_families: ["UN/ICJ/regional forum records (verify applicable forum)", "Government declassification portals", "Parliamentary/congressional records", "NGO/human-rights documentation (corroboration)"]
+    status: ACTIVE_SCAFFOLD
+  - id: "agent-archives-and-source-digger"
+    scope: "Survey and access primary-source holdings for Kanien'kehá:ka (Mohawk) of Akwesasne; priority portals: US National Archives; Akwesasne Mohawk Nation records (verify accessibility); Canada/US border administration records (verify). Log access protocols, closure status, and retrieval paths; feed the Phase F capture queue (PUBLIC_CAPTURE_UNAUTHENTICATED by default)."
+    source_families: ["US National Archives", "Akwesasne Mohawk Nation records (verify accessibility)", "Canada/US border administration records (verify)"]
+    status: ACTIVE_SCAFFOLD
