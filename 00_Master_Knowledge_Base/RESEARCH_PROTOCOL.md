@@ -1,27 +1,28 @@
-# RESEARCH PROTOCOL — Thoroughness Doctrine (Cuba Baseline, permanent)
+# RESEARCH PROTOCOL - Thoroughness Doctrine (Cuba Baseline, permanent)
 
 **Binding standard for every session, LLM, agent, and model working in this repository.**
-Codified workspace-wide in `CUBA_BASELINE_STANDARD.md` (workspace root) and registered in
-`ops-meta-repo-registry/README.md`.
+Codified in this repository's pinned standard
+[`CUBA_BASELINE_STANDARD.md`](CUBA_BASELINE_STANDARD.md). Cross-repository references are
+advisory only and live in [`CROSS_REPO_LINKS.md`](CROSS_REPO_LINKS.md).
 
-## 1. The Exemplar: Kennedy–Lansky–Onassis Vector Cluster
-The reference implementation of deep research is the Cuba repo's Onassis/Lansky/Kennedy
+## 1. The Exemplar: Kennedy-Lansky-Onassis Vector Cluster
+The reference implementation of deep research is the Cuba exemplar's Onassis/Lansky/Kennedy
 cluster (`latam-us-cu-cuba-master-litigation`):
-- `00_Master_Knowledge_Base/Master_Chronological_Vector_Timeline.md` / `.csv` — every event
+- `00_Master_Knowledge_Base/Master_Chronological_Vector_Timeline.md` / `.csv` - every event
   placed on the master chronology with year, vector ID, era tag, category, date-range, and
-  bidirectional cross-references to every related vector (e.g. vectors 1806–1813: the 1932
+  bidirectional cross-references to every related vector (e.g. vectors 1806-1813: the 1932
   consortium, 1948 strategic relationships, 1950 financial-network nexus, 1957 monopoly
   decrees, 1963 and 1968 assassination-evidence frameworks, family-political correlations).
-- `00_Master_Knowledge_Base/Master_Actor_Node_Matrix.yaml` / `_Dashboard.md` — per-entity
+- `00_Master_Knowledge_Base/Master_Actor_Node_Matrix.yaml` / `_Dashboard.md` - per-entity
   occurrence counts, temporal spans, and match tiers (seed-exact / seed-substring).
 
 ## 2. Doctrine (applies to every actor, event, and vector in this repo)
 1. **Full-continuum sweep.** Treat the entire historical continuum (200+ years where the
    record supports it) as ONE evidentiary field. Antecedents, event window, aftermath, and
-   modern successors are all in scope — never stop at the "obvious" era.
+   modern successors are all in scope - never stop at the "obvious" era.
 2. **Sequential AND correlating events.** Build the master chronology (year-ordered) AND the
    correlation graph (who/what connects to whom, across eras). Every located event is
-   *potential* evidence until affirmatively excluded with reasons — exclusion requires a
+   *potential* evidence until affirmatively excluded with reasons - exclusion requires a
    logged rationale, not silence.
 3. **Multi-era wiring.** A single actor cluster (criminal, financial, intelligence, political,
    corporate) must be traced across every era it touches, with each placement cross-linked to
@@ -49,3 +50,4 @@ cluster (`latam-us-cu-cuba-master-litigation`):
 - `00_Master_Knowledge_Base/Master_Actor_Node_Matrix.{yaml,md}` (Phase D+)
 - `03_Evidentiary_Exhibits/EVIDENCE_INTAKE_LOG.md` + `Immutable_Ledger/` captures
 - `99_Archives_and_Manifests/LEGAL_ACCURACY_REVIEW_CHECKLIST.md` (Phase H gate)
+- `VERIFICATION_KEYS/sha256_manifest.txt` (regenerate via `.opencode/pipeline/generate_sha256_manifest.py`)

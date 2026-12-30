@@ -15,6 +15,11 @@ jobs:
         with:
           fetch-depth: 0
 
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
       - name: Verify SHA-256 Manifest
         run: |
           if [ -f VERIFICATION_KEYS/sha256_manifest.txt ]; then
@@ -24,6 +29,31 @@ jobs:
           else
             echo "No sha256 manifest found; skipping hash verification."
           fi
+
+      - name: Hermeticity Gate
+        run: |
+          HITS=$(grep -rnE '[A-Za-z]:\\' . \
+            --include='*.md' --include='*.txt' --include='*.csv' --include='*.yaml' \
+            --include='*.yml' --include='*.json' --include='*.py' --include='*.ps1' \
+            --include='*.html' \
+            | grep -v '^\./99_Archives_and_Manifests/pre_bolster_backup/' \
+            | grep -v '^\./\.git/' || true)
+          if [ -n "$HITS" ]; then
+            echo "$HITS"
+            echo "HERMETICITY VIOLATION: absolute OS path detected."
+            exit 1
+          fi
+          if grep -nE 'not yet created|Planned remote' README.md; then
+            echo "HERMETICITY VIOLATION: stale remote boilerplate in README.md."
+            exit 1
+          fi
+          echo "Hermeticity gate passed."
+
+      - name: Standalone Repository Validation
+        run: python .opencode/pipeline/validate_repo.py
+
+      - name: Tool Smoke Test
+        run: python .opencode/pipeline/smoke_test_tools.py
 
       - name: Verify Vector Index Count (if present)
         run: |

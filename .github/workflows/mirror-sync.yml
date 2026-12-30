@@ -1,7 +1,7 @@
 name: Decentralized Mirror Synchronization
 
 # MIRROring to third-party hosts (GitLab/Codeberg/IPFS) requires explicit owner
-# authorization recorded in .opencode/TASK_LEDGER.md per CUBA_BASELINE_STANDARD.md sec.8.
+# authorization recorded in .opencode/TASK_LEDGER.md per 00_Master_Knowledge_Base/CUBA_BASELINE_STANDARD.md sec.8.
 # This workflow is manual-dispatch ONLY until that decision is recorded.
 on:
   workflow_dispatch:
